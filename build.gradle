@@ -46,26 +46,35 @@ allprojects {
     }
 }
 
+// Only the decoder module is published. Other modules are kept in the repo as-is
+// but have no publish repositories, and their publish tasks are disabled.
+def publishableModules = ['iabtcf-decoder']
+
 subprojects { project ->
     apply plugin: 'maven-publish'
-    publishing {
-        repositories {
-            maven {
-                name = "PublicJfrog"
-                url = uri("https://verve.jfrog.io/artifactory/verve-gradle-release-local")
-                credentials {
-                    username = "madhur.lalit@verve.com"
-                    password = "Jetsetgo@2409"
+    if (project.name in publishableModules) {
+        publishing {
+            repositories {
+                maven {
+                    name = "PublicJfrog"
+                    url = uri("https://verve.jfrog.io/artifactory/verve-gradle-release-local")
+                    credentials {
+                        username = "madhur.lalit@verve.com"
+                        password = "Jetsetgo@2409"
+                    }
                 }
-            }
-            maven {
-                name "Public"
-                url "s3://smaato-sdk-releases/"
-                authentication {
-                    awsIm(AwsImAuthentication)
+                maven {
+                    name "Public"
+                    url "s3://smaato-sdk-releases/"
+                    authentication {
+                        awsIm(AwsImAuthentication)
+                    }
                 }
             }
         }
+    } else {
+        project.tasks.withType(PublishToMavenRepository).configureEach { enabled = false }
+        project.tasks.withType(PublishToMavenLocal).configureEach { enabled = false }
     }
 }
 
