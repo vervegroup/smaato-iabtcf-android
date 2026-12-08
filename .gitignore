@@ -7,7 +7,55 @@ target
 .classpath
 .project
 .settings
-iabtcf-decoder/iabtcf-decoder.iml
-iabtcf-encoder/iabtcf-encoder.iml
-iabtcf-extras/iabtcf-extras.iml
-iabtcf-extras-jackson/iabtcf-extras-jackson.iml
+
+# IntelliJ / Android Studio module files
+*.iml
+.idea/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Gradle build helper project (generated output only)
+buildSrc/.gradle/
+buildSrc/build/
+
+# Machine-specific config (SDK path etc.)
+local.properties
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.cxx/
+*.hprof
+
+# Other IDEs / editors
+*.iws
+*.ipr
+.vscode/
+.fleet/
+.kotlin/
+.externalNativeBuild/
+
+# Claude Code local files
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets and signing material (never commit)
+*.jks
+*.keystore
+.env
+.env.*
+*.pem
+google-services.json
+
+# Logs and temp files
+hs_err_pid*
+*.log
+*.swp
+*.orig
+*.rej
