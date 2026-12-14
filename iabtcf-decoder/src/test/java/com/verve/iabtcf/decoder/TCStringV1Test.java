@@ -26,6 +26,7 @@ import static org.junit.Assert.assertThat;
 import static org.junit.Assert.assertTrue;
 
 import java.time.Instant;
+import java.util.Date;
 import java.util.Set;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
@@ -57,8 +58,8 @@ public class TCStringV1Test {
         assertEquals(234, model.getCmpVersion());
         assertEquals(5, model.getConsentScreen());
         assertEquals("EN", model.getConsentLanguage());
-        assertEquals(Instant.parse("2019-02-04T21:16:05.200Z"), model.getCreated());
-        assertEquals(Instant.parse("2019-04-09T14:35:10.200Z"), model.getLastUpdated());
+        assertEquals(Date.from(Instant.parse("2019-02-04T21:16:05.200Z")), model.getCreated());
+        assertEquals(Date.from(Instant.parse("2019-04-09T14:35:10.200Z")), model.getLastUpdated());
         assertEquals(141, model.getVendorListVersion());
         assertTrue(model.getPurposesConsent().isEmpty());
         assertFalse(model.getPurposesConsent().contains(1));

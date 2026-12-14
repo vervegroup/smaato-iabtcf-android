@@ -32,6 +32,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Base64;
 import java.util.List;
+import java.util.Date;
 
 import org.junit.Test;
 
@@ -74,8 +75,8 @@ public class TCStringV2Test {
         TCString tcModel = parse("COtybn4PA_zT4KjACBENAPCIAEBAAECAAIAAAAAAAAAA");
 
         assertEquals(2, tcModel.getVersion());
-        assertEquals(Instant.parse("2020-01-26T17:01:00Z"), tcModel.getCreated());
-        assertEquals(Instant.parse("2021-02-02T17:01:00Z"), tcModel.getLastUpdated());
+        assertEquals(Date.from(Instant.parse("2020-01-26T17:01:00Z")), tcModel.getCreated());
+        assertEquals(Date.from(Instant.parse("2021-02-02T17:01:00Z")), tcModel.getLastUpdated());
         assertEquals(675, tcModel.getCmpId());
         assertEquals(2, tcModel.getCmpVersion());
         assertEquals(1, tcModel.getConsentScreen());
