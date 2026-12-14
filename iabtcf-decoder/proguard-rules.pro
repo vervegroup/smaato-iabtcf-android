@@ -1,66 +1,66 @@
--keep class com.smaato.iabtcf.** { *; }
--keepnames class com.smaato.iabtcf.**
+-keep class com.verve.iabtcf.** { *; }
+-keepnames class com.verve.iabtcf.**
 
 -dontshrink
 
 
--keep interface com.smaato.iabtcf.** { *; }
--keepnames interface com.smaato.iabtcf.**
+-keep interface com.verve.iabtcf.** { *; }
+-keepnames interface com.verve.iabtcf.**
 
 
--keep class com.smaato.iabtcf.utils.FieldDefs$* {
+-keep class com.verve.iabtcf.utils.FieldDefs$* {
     *;
 }
 
--keepnames class com.smaato.iabtcf.utils.FieldDefs$*
+-keepnames class com.verve.iabtcf.utils.FieldDefs$*
 
 
--keep class com.smaato.iabtcf.utils.FieldDefs$LengthSupplierFunctionAdapter {
-    <init>(com.smaato.iabtcf.utils.FieldDefs$LengthSupplier);
-    public java.lang.Integer apply(com.smaato.iabtcf.utils.BitReader);
+-keep class com.verve.iabtcf.utils.FieldDefs$LengthSupplierFunctionAdapter {
+    <init>(com.verve.iabtcf.utils.FieldDefs$LengthSupplier);
+    public java.lang.Integer apply(com.verve.iabtcf.utils.BitReader);
 }
 
--keep class com.smaato.iabtcf.utils.FieldDefs$OffsetSupplierFunctionAdapter {
-    <init>(com.smaato.iabtcf.utils.FieldDefs$OffsetSupplier);
-    public java.lang.Integer apply(com.smaato.iabtcf.utils.BitReader);
+-keep class com.verve.iabtcf.utils.FieldDefs$OffsetSupplierFunctionAdapter {
+    <init>(com.verve.iabtcf.utils.FieldDefs$OffsetSupplier);
+    public java.lang.Integer apply(com.verve.iabtcf.utils.BitReader);
 }
 
--keepnames class com.smaato.iabtcf.utils.FieldDefs$LengthSupplierFunctionAdapter
--keepnames class com.smaato.iabtcf.utils.FieldDefs$OffsetSupplierFunctionAdapter
+-keepnames class com.verve.iabtcf.utils.FieldDefs$LengthSupplierFunctionAdapter
+-keepnames class com.verve.iabtcf.utils.FieldDefs$OffsetSupplierFunctionAdapter
 
 
--keep class com.smaato.iabtcf.utils.FieldDefs$PptcCustomPurposesConsentSupplier { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$PptcCustomPurposesLiTransparencySupplier { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$V1PpcCustomPurposesBitfieldSupplier { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$OffsetSupplierNotSupported { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$OffsetSupplierConstant { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$OffsetSupplierFrom { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$OffsetSupplierFromPrevious { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$LengthSupplierConstant { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$PublisherRestrictionLengthSupplier { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$BitRangeFieldLengthSupplier { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$BitRangeFieldV1LengthSupplier { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$MemoizingFunction { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$PptcCustomPurposesConsentSupplier { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$PptcCustomPurposesLiTransparencySupplier { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$V1PpcCustomPurposesBitfieldSupplier { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$OffsetSupplierNotSupported { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$OffsetSupplierConstant { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$OffsetSupplierFrom { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$OffsetSupplierFromPrevious { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$LengthSupplierConstant { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$PublisherRestrictionLengthSupplier { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$BitRangeFieldLengthSupplier { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$BitRangeFieldV1LengthSupplier { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$MemoizingFunction { *; }
 
 
--keep interface com.smaato.iabtcf.utils.FieldDefs$LengthSupplier { *; }
--keep interface com.smaato.iabtcf.utils.FieldDefs$OffsetSupplier { *; }
--keep interface com.smaato.iabtcf.utils.BitReaderFunction { *; }
+-keep interface com.verve.iabtcf.utils.FieldDefs$LengthSupplier { *; }
+-keep interface com.verve.iabtcf.utils.FieldDefs$OffsetSupplier { *; }
+-keep interface com.verve.iabtcf.utils.BitReaderFunction { *; }
 
 
--keep class * implements com.smaato.iabtcf.utils.FieldDefs$LengthSupplier { *; }
--keep class * implements com.smaato.iabtcf.utils.FieldDefs$OffsetSupplier { *; }
--keep class * implements com.smaato.iabtcf.utils.BitReaderFunction { *; }
+-keep class * implements com.verve.iabtcf.utils.FieldDefs$LengthSupplier { *; }
+-keep class * implements com.verve.iabtcf.utils.FieldDefs$OffsetSupplier { *; }
+-keep class * implements com.verve.iabtcf.utils.BitReaderFunction { *; }
 -keep class * implements java.util.function.Function { *; }
 
 
--keep class com.smaato.iabtcf.utils.BitReader { *; }
--keep class com.smaato.iabtcf.utils.BitReader$* { *; }
+-keep class com.verve.iabtcf.utils.BitReader { *; }
+-keep class com.verve.iabtcf.utils.BitReader$* { *; }
 
 
--keep class com.smaato.iabtcf.decoder.** { *; }
--keep class com.smaato.iabtcf.encoder.** { *; }
--keep class com.smaato.iabtcf.extras.** { *; }
+-keep class com.verve.iabtcf.decoder.** { *; }
+-keep class com.verve.iabtcf.encoder.** { *; }
+-keep class com.verve.iabtcf.extras.** { *; }
 
 
 # Keep InnerClasses attributes (CRITICAL for API 21)
@@ -82,7 +82,7 @@
 -keepattributes LocalVariableTypeTable
 
 
--keepclasseswithmembernames class com.smaato.iabtcf.** {
+-keepclasseswithmembernames class com.verve.iabtcf.** {
     <init>(...);
     <clinit>(...);
     *** *(...);
@@ -124,4 +124,4 @@
 -dontoptimize
 
 # Keep everything in IABTCF package
--keeppackagenames com.smaato.iabtcf.**
+-keeppackagenames com.verve.iabtcf.**

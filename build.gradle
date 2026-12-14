@@ -28,7 +28,7 @@ buildscript {
 }
 
 allprojects {
-    project.group = 'com.smaato.android.sdk'
+    project.group = 'com.verve'
     project.version = versionName
     repositories {
         google()

@@ -5,7 +5,7 @@ apply plugin: "maven-publish"
 android {
     compileSdk 35
 
-    namespace 'com.smaato.iabtcf'
+    namespace 'com.verve.iabtcf'
 
     defaultConfig {
         minSdkVersion 21

@@ -1,19 +1,19 @@
 # ============================================
 # Keep public API
 # ============================================
--keep public class com.smaato.iabtcf.decoder.** { public *; }
--keep public interface com.smaato.iabtcf.** { *; }
+-keep public class com.verve.iabtcf.decoder.** { public *; }
+-keep public interface com.verve.iabtcf.** { *; }
 
 # ============================================
 # API 21-23 compatibility: Inner class rules
 # ============================================
 
--keep class com.smaato.iabtcf.utils.FieldDefs { *; }
--keep class com.smaato.iabtcf.utils.FieldDefs$* { *; }
--keep class com.smaato.iabtcf.utils.BitReader { *; }
--keep class com.smaato.iabtcf.utils.BitReader$* { *; }
--keep class com.smaato.iabtcf.utils.BitReaderFunction { *; }
--keep class com.smaato.iabtcf.utils.LengthOffsetCache { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs { *; }
+-keep class com.verve.iabtcf.utils.FieldDefs$* { *; }
+-keep class com.verve.iabtcf.utils.BitReader { *; }
+-keep class com.verve.iabtcf.utils.BitReader$* { *; }
+-keep class com.verve.iabtcf.utils.BitReaderFunction { *; }
+-keep class com.verve.iabtcf.utils.LengthOffsetCache { *; }
 
 # Keep the inner class ↔ enclosing class relationship metadata
 -keepattributes InnerClasses, EnclosingMethod
