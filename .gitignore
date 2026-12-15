@@ -59,3 +59,7 @@ hs_err_pid*
 *.swp
 *.orig
 *.rej
+
+# R8 / ProGuard generated output
+proguard-config.txt
+proguard-mapping.txt
