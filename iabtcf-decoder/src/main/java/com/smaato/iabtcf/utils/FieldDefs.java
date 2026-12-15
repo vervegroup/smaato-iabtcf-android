@@ -125,10 +125,7 @@ public enum FieldDefs {
     private volatile boolean isDynamicInit = false;
 
 
-    // ============================================
-    // ENUM CONSTRUCTORS
-    // ============================================
-
+    // =====================================
     FieldDefs(int length, FieldDefs field) {
         assert field != this;
 
